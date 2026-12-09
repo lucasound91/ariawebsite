@@ -4,8 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#11110f">
-  <meta name="description" content="ARIA brings together live violin and electronic music to create an unforgettable musical experience for weddings, luxury events and extraordinary places. Cape Town and beyond.">
-  <title>ARIA | Live Violin & DJ Experience</title>
+  <meta name="description" content="ARIA is a live violinist and DJ experience from Cape Town, South Africa. Expressive violin and electronic music create distinctive, emotionally resonant performances for luxury weddings, premium corporate events and immersive destinations.">
+  <meta name="author" content="ARIA">
+  <meta name="robots" content="index, follow">
+  <title>ARIA | Live Violinist & DJ for Luxury Events | Cape Town</title>
+
+  <link rel="canonical" href="https://www.ariaviolin.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ARIA">
+  <meta property="og:title" content="ARIA | Live Violin & Electronic Music Experience">
+  <meta property="og:description" content="Expressive live violin meets electronic music. Distinctive performances for luxury weddings, premium corporate events and extraordinary destinations in Cape Town, South Africa and beyond.">
+  <meta property="og:url" content="https://www.ariaviolin.com/">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,16 +32,9 @@
       --sans: 'DM Sans', sans-serif;
     }
 
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
 
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 85px;
-    }
+    html { scroll-behavior: smooth; scroll-padding-top: 85px; }
 
     body {
       background: var(--dark);
@@ -43,353 +45,184 @@
       overflow-x: hidden;
     }
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+    a { color: inherit; text-decoration: none; }
 
     .nav {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      z-index: 10;
-      padding: 26px 7%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      border-bottom: 1px solid rgba(255,255,255,0.12);
+      position: absolute; top: 0; left: 0; width: 100%; z-index: 10;
+      padding: 26px 7%; display: flex; align-items: center;
+      justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.12);
     }
 
     .logo {
-      font-family: var(--serif);
-      font-size: 32px;
-      letter-spacing: 7px;
-      font-weight: 400;
+      font-family: var(--serif); font-size: 32px; letter-spacing: 7px; font-weight: 400;
     }
 
     .nav-links {
-      display: flex;
-      gap: 38px;
-      align-items: center;
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      display: flex; gap: 38px; align-items: center;
+      font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
     }
 
-    .nav-links a {
-      transition: color .3s;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold);
-    }
-
-    .nav-cta {
-      border: 1px solid var(--gold);
-      padding: 11px 20px;
-    }
+    .nav-links a { transition: color .3s; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta { border: 1px solid var(--gold); padding: 11px 20px; }
 
     .menu-toggle {
-      display: none;
-      background: none;
-      border: 0;
-      color: var(--cream);
-      font-size: 25px;
-      cursor: pointer;
+      display: none; background: none; border: 0; color: var(--cream);
+      font-size: 25px; cursor: pointer;
     }
 
     .hero {
-      min-height: 760px;
-  height: 100vh;
-  max-height: 1000px;
-  position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: #11110f;
-  overflow: hidden;
-}
+      min-height: 760px; height: 100vh; max-height: 1000px; position: relative;
+      display: flex; align-items: center; justify-content: center;
+      text-align: center; background: #11110f; overflow: hidden;
+    }
 
-.hero::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  background: linear-gradient(
-    180deg,
-    rgba(10,10,9,.45),
-    rgba(10,10,9,.35) 45%,
-    #11110f 100%
-  );
-}
+    .hero::after {
+      content: ''; position: absolute; inset: 0; z-index: 1;
+      background: linear-gradient(180deg, rgba(10,10,9,.45), rgba(10,10,9,.35) 45%, #11110f 100%);
+    }
 
-.hero-video {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-  z-index: 0;
+    .hero-video {
+      position: absolute; inset: 0; width: 100%; height: 100%;
+      object-fit: cover; object-position: center; z-index: 0;
     }
 
     .hero-content {
-      position: relative;
-      z-index: 2;
-      padding: 100px 20px 30px;
+      position: relative; z-index: 2; padding: 100px 20px 30px;
       animation: reveal 1.5s ease both;
     }
 
     .eyebrow {
-      color: var(--gold);
-      font-size: 10px;
-      letter-spacing: 5px;
-      text-transform: uppercase;
-      margin-bottom: 24px;
+      color: var(--gold); font-size: 10px; letter-spacing: 5px;
+      text-transform: uppercase; margin-bottom: 24px;
     }
 
     .hero h1 {
-      font-family: var(--serif);
-      font-weight: 300;
-      font-size: clamp(90px, 17vw, 190px);
-      letter-spacing: 18px;
-      line-height: 1;
-      margin-right: -18px;
+      font-family: var(--serif); font-weight: 300;
+      font-size: clamp(90px, 17vw, 190px); letter-spacing: 18px;
+      line-height: 1; margin-right: -18px;
     }
 
     .hero-subtitle {
-      font-family: var(--serif);
-      font-size: clamp(22px, 3vw, 32px);
-      font-weight: 300;
-      letter-spacing: 2px;
-      margin-top: 22px;
+      font-family: var(--serif); font-size: clamp(22px, 3vw, 32px);
+      font-weight: 300; letter-spacing: 2px; margin-top: 22px;
     }
 
     .hero-description {
-      color: rgba(238,233,223,.8);
-      font-size: 12px;
-      letter-spacing: 2px;
-      margin-top: 18px;
+      color: rgba(238,233,223,.8); font-size: 12px;
+      letter-spacing: 2px; margin-top: 18px;
     }
 
     .hero-actions {
-      margin-top: 42px;
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      flex-wrap: wrap;
+      margin-top: 42px; display: flex; justify-content: center;
+      gap: 16px; flex-wrap: wrap;
     }
 
     .button {
-      display: inline-block;
-      padding: 15px 29px;
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      transition: all .3s ease;
+      display: inline-block; padding: 15px 29px; font-size: 10px;
+      letter-spacing: 2px; text-transform: uppercase; transition: all .3s ease;
     }
 
-    .button-gold {
-      background: var(--gold);
-      color: #171611;
-    }
-
-    .button-gold:hover {
-      background: var(--cream);
-    }
-
-    .button-outline {
-      border: 1px solid rgba(238,233,223,.65);
-    }
-
-    .button-outline:hover {
-      border-color: var(--gold);
-      color: var(--gold);
-    }
+    .button-gold { background: var(--gold); color: #171611; }
+    .button-gold:hover { background: var(--cream); }
+    .button-outline { border: 1px solid rgba(238,233,223,.65); }
+    .button-outline:hover { border-color: var(--gold); color: var(--gold); }
 
     .scroll-note {
-      position: absolute;
-      bottom: 38px;
-      left: 50%;
-      transform: translateX(-50%);
-      font-size: 9px;
-      letter-spacing: 3px;
-      color: var(--muted);
-      text-transform: uppercase;
+      position: absolute; bottom: 38px; left: 50%; transform: translateX(-50%);
+      font-size: 9px; letter-spacing: 3px; color: var(--muted); text-transform: uppercase;
     }
 
-    .section {
-      padding: 120px 9%;
-    }
+    .section { padding: 120px 9%; }
 
     .section-label {
-      color: var(--gold);
-      font-size: 10px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      margin-bottom: 24px;
+      color: var(--gold); font-size: 10px; letter-spacing: 4px;
+      text-transform: uppercase; margin-bottom: 24px;
     }
 
     .section h2 {
-      font-family: var(--serif);
-      font-weight: 300;
-      font-size: clamp(42px, 6vw, 68px);
-      line-height: 1.12;
+      font-family: var(--serif); font-weight: 300;
+      font-size: clamp(42px, 6vw, 68px); line-height: 1.12;
     }
 
     .intro {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 100px;
-      align-items: center;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 100px; align-items: center;
     }
 
     .intro-copy p {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 2;
-      margin-top: 20px;
+      color: var(--muted); font-size: 14px; line-height: 2; margin-top: 20px;
     }
 
     .intro-image {
-  min-height: 480px;
-  background:
-    linear-gradient(0deg, rgba(0,0,0,.1), transparent),
-    url('images/violin-performance-4.jpg') center / cover;
-}
+      min-height: 480px;
+      background: linear-gradient(0deg, rgba(0,0,0,.1), transparent),
+        url('images/violin-performance-4.jpg') center / cover;
+    }
 
     .experience {
-      background: var(--dark-soft);
-      text-align: center;
-      padding: 125px 9%;
+      background: var(--dark-soft); text-align: center; padding: 125px 9%;
     }
 
-    .experience h2 {
-      max-width: 850px;
-      margin: 0 auto;
-    }
+    .experience h2 { max-width: 850px; margin: 0 auto; }
 
     .experience-description {
-      max-width: 650px;
-      color: var(--muted);
-      margin: 28px auto 0;
-      font-size: 14px;
-      line-height: 2;
+      max-width: 700px; color: var(--muted); margin: 28px auto 0;
+      font-size: 14px; line-height: 2;
     }
 
     .experience-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 1px;
-      background: var(--line);
-      margin-top: 75px;
-      border: 1px solid var(--line);
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px;
+      background: var(--line); margin-top: 75px; border: 1px solid var(--line);
     }
 
-    .experience-item {
-      padding: 42px 24px;
-      background: var(--dark-soft);
-    }
-
-    .experience-item span {
-      color: var(--gold);
-      font-family: var(--serif);
-      font-size: 36px;
-    }
-
+    .experience-item { padding: 42px 24px; background: var(--dark-soft); }
+    .experience-item span { color: var(--gold); font-family: var(--serif); font-size: 36px; }
     .experience-item h3 {
-      font-family: var(--serif);
-      font-size: 25px;
-      font-weight: 400;
-      margin: 10px 0;
+      font-family: var(--serif); font-size: 25px; font-weight: 400; margin: 10px 0;
     }
+    .experience-item p { font-size: 12px; color: var(--muted); }
 
-    .experience-item p {
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .performance {
-      text-align: center;
-    }
-
-    .performance h2 {
-      margin-bottom: 20px;
-    }
-
+    .performance { text-align: center; }
+    .performance h2 { margin-bottom: 20px; }
     .performance p {
-      max-width: 600px;
-      color: var(--muted);
-      margin: 0 auto;
-      font-size: 14px;
+      max-width: 650px; color: var(--muted); margin: 0 auto; font-size: 14px;
     }
 
     .video-placeholder {
-      margin-top: 55px;
-      min-height: 430px;
-      background:
-        linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
+      margin-top: 55px; min-height: 430px;
+      background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.65)),
         url('images/performance-cover.jpg') center / cover;
-      display: flex;
-      justify-content: center;
-      align-items: center;
+      display: flex; justify-content: center; align-items: center;
     }
 
     .play-button {
-      width: 76px;
-      height: 76px;
-      border: 1px solid rgba(255,255,255,.8);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 20px;
-      transition: all .3s;
+      width: 76px; height: 76px; border: 1px solid rgba(255,255,255,.8);
+      border-radius: 50%; display: flex; align-items: center;
+      justify-content: center; font-size: 20px; transition: all .3s;
     }
 
-    .play-button:hover {
-      background: var(--gold);
-      color: var(--dark);
-      border-color: var(--gold);
-    }
+    .play-button:hover { background: var(--gold); color: var(--dark); border-color: var(--gold); }
 
     .performance-caption {
-      margin-top: 18px;
-      color: var(--muted);
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
+      margin-top: 18px; color: var(--muted); font-size: 10px;
+      letter-spacing: 2px; text-transform: uppercase;
     }
 
-    .occasions {
-      background: var(--dark-soft);
-      text-align: center;
-    }
+    .occasions { background: var(--dark-soft); text-align: center; }
 
     .occasion-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
-      margin-top: 60px;
-      text-align: left;
+      display: grid; grid-template-columns: repeat(3, 1fr);
+      gap: 22px; margin-top: 60px; text-align: left;
     }
 
     .occasion-card {
-      min-height: 370px;
-      position: relative;
-      display: flex;
-      align-items: flex-end;
-      overflow: hidden;
-      background-size: cover;
-      background-position: center;
+      min-height: 370px; position: relative; display: flex; align-items: flex-end;
+      overflow: hidden; background-size: cover; background-position: center;
     }
 
     .occasion-card::before {
-      content: '';
-      position: absolute;
-      inset: 0;
+      content: ''; position: absolute; inset: 0;
       background: linear-gradient(0deg, rgba(0,0,0,.85), transparent 75%);
       transition: background .3s;
     }
@@ -398,200 +231,84 @@
       background: linear-gradient(0deg, rgba(0,0,0,.9), rgba(0,0,0,.1));
     }
 
-    .occasion-one {
-      background-image: url('images/wedding.png');
-    }
+    .occasion-one { background-image: url('images/wedding.png'); }
+    .occasion-two { background-image: url('images/corporate-2.jpg'); }
+    .occasion-three { background-image: url('images/extraordinary.png'); }
 
-    .occasion-two {
-      background-image: url('images/corporate-2.jpg');
-    }
-
-    .occasion-three {
-      background-image: url('images/extraordinary.png');
-    }
-
-    .occasion-text {
-      position: relative;
-      padding: 30px;
-    }
-
-    .occasion-text h3 {
-      font-family: var(--serif);
-      font-weight: 400;
-      font-size: 32px;
-    }
-
-    .occasion-text p {
-      color: rgba(255,255,255,.7);
-      font-size: 11px;
-      margin-top: 5px;
-    }
+    .occasion-text { position: relative; padding: 30px; }
+    .occasion-text h3 { font-family: var(--serif); font-weight: 400; font-size: 32px; }
+    .occasion-text p { color: rgba(255,255,255,.7); font-size: 11px; margin-top: 5px; }
 
     .about {
-      display: grid;
-      grid-template-columns: .85fr 1.15fr;
-      gap: 100px;
-      align-items: center;
+      display: grid; grid-template-columns: .85fr 1.15fr;
+      gap: 100px; align-items: center;
     }
 
     .about-image {
-  min-height: 560px;
-  background:
-    linear-gradient(0deg, rgba(0,0,0,.1), transparent),
-    url('images/aria-portrait-granite.jpg') center / cover;
-}
+      min-height: 560px;
+      background: linear-gradient(0deg, rgba(0,0,0,.1), transparent),
+        url('images/aria-portrait-granite.jpg') center / cover;
+    }
 
     .about-copy p {
-      font-size: 14px;
-      line-height: 2;
-      color: var(--muted);
-      margin-top: 22px;
+      font-size: 14px; line-height: 2; color: var(--muted); margin-top: 22px;
     }
 
     .about-signature {
-      font-family: var(--serif);
-      font-size: 32px;
-      font-style: italic;
-      color: var(--gold);
-      margin-top: 30px;
+      font-family: var(--serif); font-size: 32px;
+      font-style: italic; color: var(--gold); margin-top: 30px;
     }
 
     .contact {
-      background: var(--dark-soft);
-      text-align: center;
-      padding: 130px 9%;
+      background: var(--dark-soft); text-align: center; padding: 130px 9%;
     }
 
-    .contact h2 {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-
-    .contact p {
-      color: var(--muted);
-      margin: 25px auto 35px;
-      font-size: 14px;
-    }
+    .contact h2 { max-width: 800px; margin: 0 auto; }
+    .contact p { color: var(--muted); margin: 25px auto 35px; font-size: 14px; }
 
     .contact-email {
-      display: block;
-      font-family: var(--serif);
-      font-size: clamp(20px, 3vw, 32px);
-      color: var(--gold);
-      margin-top: 35px;
+      display: block; font-family: var(--serif);
+      font-size: clamp(20px, 3vw, 32px); color: var(--gold); margin-top: 35px;
     }
 
     footer {
-      padding: 35px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      border-top: 1px solid var(--line);
-      color: var(--muted);
-      font-size: 10px;
-      letter-spacing: 1px;
-      gap: 20px;
-      flex-wrap: wrap;
+      padding: 35px 7%; display: flex; justify-content: space-between;
+      align-items: center; border-top: 1px solid var(--line);
+      color: var(--muted); font-size: 10px; letter-spacing: 1px;
+      gap: 20px; flex-wrap: wrap;
     }
 
     footer .footer-logo {
-      font-family: var(--serif);
-      font-size: 25px;
-      letter-spacing: 5px;
-      color: var(--cream);
+      font-family: var(--serif); font-size: 25px;
+      letter-spacing: 5px; color: var(--cream);
     }
 
-    footer a:hover {
-      color: var(--gold);
-    }
+    footer a:hover { color: var(--gold); }
 
     @keyframes reveal {
-      from {
-        opacity: 0;
-        transform: translateY(25px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
+      from { opacity: 0; transform: translateY(25px); }
+      to { opacity: 1; transform: translateY(0); }
     }
 
     @media (max-width: 800px) {
-      .nav {
-        padding: 20px 6%;
-      }
-
-      .menu-toggle {
-        display: block;
-      }
-
+      .nav { padding: 20px 6%; }
+      .menu-toggle { display: block; }
       .nav-links {
-        display: none;
-        position: absolute;
-        top: 75px;
-        left: 0;
-        width: 100%;
-        padding: 30px;
-        background: #171714;
-        flex-direction: column;
-        gap: 24px;
+        display: none; position: absolute; top: 75px; left: 0; width: 100%;
+        padding: 30px; background: #171714; flex-direction: column; gap: 24px;
       }
-
-      .nav-links.open {
-        display: flex;
-      }
-
-      .hero {
-        min-height: 680px;
-        height: 90vh;
-      }
-
-      .hero h1 {
-        letter-spacing: 9px;
-        margin-right: -9px;
-      }
-
-      .section {
-        padding: 85px 7%;
-      }
-
-      .intro,
-      .about {
-        grid-template-columns: 1fr;
-        gap: 40px;
-      }
-
-      .intro-image {
-        min-height: 380px;
-        order: -1;
-      }
-
-      .about-image {
-        min-height: 420px;
-      }
-
-      .experience-grid,
-      .occasion-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .occasion-card {
-        min-height: 330px;
-      }
-
-      .video-placeholder {
-        min-height: 280px;
-      }
-
-      .contact {
-        padding: 90px 7%;
-      }
-
-      footer {
-        justify-content: center;
-        text-align: center;
-        flex-direction: column;
-      }
+      .nav-links.open { display: flex; }
+      .hero { min-height: 680px; height: 90vh; }
+      .hero h1 { letter-spacing: 9px; margin-right: -9px; }
+      .section { padding: 85px 7%; }
+      .intro, .about { grid-template-columns: 1fr; gap: 40px; }
+      .intro-image { min-height: 380px; order: -1; }
+      .about-image { min-height: 420px; }
+      .experience-grid, .occasion-grid { grid-template-columns: 1fr; }
+      .occasion-card { min-height: 330px; }
+      .video-placeholder { min-height: 280px; }
+      .contact { padding: 90px 7%; }
+      footer { justify-content: center; text-align: center; flex-direction: column; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -602,15 +319,71 @@
       }
     }
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.ariaviolin.com/#organization",
+        "name": "ARIA",
+        "url": "https://www.ariaviolin.com/",
+        "email": "bookings@ariaviolin.com",
+        "sameAs": [
+          "https://www.instagram.com/aria_violinist/",
+          "https://thegigster.com/book/aria"
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.ariaviolin.com/#artist",
+        "name": "ARIA",
+        "jobTitle": "Violinist and DJ",
+        "description": "A classically trained violinist and DJ with a music degree, combining expressive live violin improvisation and electronic music.",
+        "url": "https://www.ariaviolin.com/",
+        "worksFor": { "@id": "https://www.ariaviolin.com/#organization" },
+        "homeLocation": {
+          "@type": "Place",
+          "name": "Cape Town, South Africa"
+        }
+      },
+      {
+        "@type": "MusicGroup",
+        "@id": "https://www.ariaviolin.com/#music-project",
+        "name": "ARIA",
+        "url": "https://www.ariaviolin.com/",
+        "genre": ["Electronic music", "Organic house", "Melodic house", "Ambient electronic music"],
+        "description": "A live violin and DJ experience combining expressive violin improvisation with curated electronic music for premium events and immersive destinations.",
+        "founder": { "@id": "https://www.ariaviolin.com/#artist" }
+      },
+      {
+        "@type": "Service",
+        "@id": "https://www.ariaviolin.com/#live-performance",
+        "name": "Live Violin and DJ Performance",
+        "serviceType": "Live music performance and DJ entertainment",
+        "provider": { "@id": "https://www.ariaviolin.com/#organization" },
+        "areaServed": [
+          { "@type": "City", "name": "Cape Town" },
+          { "@type": "AdministrativeArea", "name": "Western Cape" },
+          { "@type": "Country", "name": "South Africa" }
+        ],
+        "audience": {
+          "@type": "Audience",
+          "audienceType": "Luxury weddings, premium corporate events, event producers and luxury hospitality experiences"
+        },
+        "description": "Expressive live violin performed alongside electronic music, moving from atmospheric soundscapes to high-energy dancefloor performances. Designed to command attention, evoke feeling and create memorable shared experiences."
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
 
   <nav class="nav">
-    <a href="#" class="logo">ARIA</a>
-
+    <a href="#" class="logo" aria-label="ARIA home">ARIA</a>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
-
     <div class="nav-links" id="navLinks">
       <a href="#experience">The Experience</a>
       <a href="#performance">Watch & Listen</a>
@@ -621,19 +394,14 @@
   </nav>
 
   <header class="hero">
-    <video class="hero-video"
-       autoplay
-       muted
-       loop
-       playsinline
-       preload="auto">
-  <source src="Hero%20video.mp4" type="video/mp4">
-</video>
+    <video class="hero-video" autoplay muted loop playsinline preload="auto">
+      <source src="Hero%20video.mp4" type="video/mp4">
+    </video>
     <div class="hero-content">
       <div class="eyebrow">Cape Town · South Africa · Beyond</div>
       <h1>ARIA</h1>
-      <div class="hero-subtitle">Live Violin & DJ Experience</div>
-      <p class="hero-description">Electronic music. Live improvisation. An unforgettable atmosphere.</p>
+      <div class="hero-subtitle">Live Violin & Electronic Music</div>
+      <p class="hero-description">Music that commands attention. Experiences that evoke feeling.</p>
       <div class="hero-actions">
         <a href="#performance" class="button button-gold">Discover ARIA</a>
         <a href="#contact" class="button button-outline">Enquire Now</a>
@@ -642,139 +410,129 @@
     <div class="scroll-note">Scroll to discover &nbsp; ↓</div>
   </header>
 
-  <section class="section intro" id="experience">
-    <div class="intro-copy">
-      <div class="section-label">The ARIA experience</div>
-      <h2>Where strings meet electronic sound.</h2>
-      <p>
-        A meeting of organic expression and electronic rhythm. ARIA brings live violin improvisation into the world of DJ performance, creating a sound that is immersive, unexpected and entirely in the moment.
+  <main>
+    <section class="section intro" id="experience">
+      <div class="intro-copy">
+        <div class="section-label">The ARIA experience</div>
+        <h2>Where expressive violin meets electronic energy.</h2>
+        <p>
+          ARIA is a live violinist and DJ experience from Cape Town, South Africa, bringing together expressive live violin and carefully curated electronic music. Rooted in classical training and shaped by improvisation, the performance pairs the human voice of the violin with the depth, rhythm and energy of electronic sound.
+        </p>
+        <p>
+          More than background music, ARIA is designed to be noticed. The interplay of live musicianship and electronic beats captures attention, evokes feeling and gives an event its own atmosphere — creating moments guests connect with, remember and carry with them.
+        </p>
+      </div>
+      <div class="intro-image"></div>
+    </section>
+
+    <section class="experience">
+      <div class="section-label">More than music</div>
+      <h2>A performance that changes the atmosphere.</h2>
+      <p class="experience-description">
+        Each performance responds to its setting and the people within it. ARIA moves fluidly from spacious, atmospheric soundscapes and expressive violin melodies to uplifting electronic rhythms and high-energy dancefloors. The result is a shared musical experience built around presence, connection and collective energy.
       </p>
-      <p>
-        Moving between atmospheric melodies, hypnotic rhythms and uplifting energy, each performance unfolds as a unique musical journey.
-      </p>
-    </div>
-    <div class="intro-image"></div>
-  </section>
 
-  <section class="experience">
-    <div class="section-label">More than music</div>
-    <h2>A live experience that moves with the moment.</h2>
-    <p class="experience-description">
-      The expressive voice of the violin meets carefully curated electronic music. Through live improvisation, mixing and musical interplay, ARIA creates an atmosphere that evolves with the setting, the energy and the people in the room.
-    </p>
-
-    <div class="experience-grid">
-      <div class="experience-item">
-        <span>01</span>
-        <h3>Live Violin</h3>
-        <p>Expressive melodies and spontaneous improvisation.</p>
-      </div>
-      <div class="experience-item">
-        <span>02</span>
-        <h3>Electronic Music</h3>
-        <p>Organic, melodic and atmospheric electronic sounds.</p>
-      </div>
-      <div class="experience-item">
-        <span>03</span>
-        <h3>One Performance</h3>
-        <p>A seamless fusion of musicianship and DJ performance.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section performance" id="performance">
-    <div class="section-label">Watch & listen</div>
-    <h2>Experience ARIA in motion.</h2>
-    <p>
-      An expression of music, movement and atmosphere. Discover the sound and energy of a live ARIA performance.
-    </p>
-
-    <!-- Replace this background with your performance video when ready -->
-    <div class="video-placeholder">
-  <video
-    controls
-    playsinline
-    preload="metadata"
-    poster="images/performance-cover.jpg"
-    style="width: 100%; height: 100%; object-fit: cover; display: block;"
-  >
-    <source
-      src="https://res.cloudinary.com/ykzoh2xo/video/upload/v1794243301/ARIA_Sizzle_Reel_Website_1.mp4"
-      type="video/mp4"
-    >
-    Your browser does not support HTML video.
-  </video>
-</div>
-    <div class="performance-caption">Live performance · Cape Town</div>
-  </section>
-
-  <section class="section occasions" id="occasions">
-    <div class="section-label">The setting</div>
-    <h2>Made for extraordinary moments.</h2>
-
-    <div class="occasion-grid">
-      <div class="occasion-card occasion-one">
-        <div class="occasion-text">
-          <h3>Weddings</h3>
-          <p>A distinctive musical experience for unforgettable celebrations.</p>
+      <div class="experience-grid">
+        <div class="experience-item">
+          <span>01</span>
+          <h3>Expressive Violin</h3>
+          <p>Classical foundations, live improvisation and a distinctive human voice.</p>
+        </div>
+        <div class="experience-item">
+          <span>02</span>
+          <h3>Electronic Sound</h3>
+          <p>Organic, melodic and atmospheric music with rhythm, depth and energy.</p>
+        </div>
+        <div class="experience-item">
+          <span>03</span>
+          <h3>A Living Performance</h3>
+          <p>A seamless fusion of musicianship and DJ performance, shaped by the moment.</p>
         </div>
       </div>
+    </section>
 
-      <div class="occasion-card occasion-two">
-        <div class="occasion-text">
-          <h3>Events</h3>
-          <p>Elevating corporate gatherings, private celebrations and occasions.</p>
+    <section class="section performance" id="performance">
+      <div class="section-label">Watch & listen</div>
+      <h2>Experience ARIA in motion.</h2>
+      <p>
+        See and hear the interplay of live violin and electronic music — an evolving performance that can shift from atmospheric listening to an uplifting dancefloor.
+      </p>
+
+      <div class="video-placeholder">
+        <video controls playsinline preload="metadata" poster="images/performance-cover.jpg" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+          <source src="https://res.cloudinary.com/ykzoh2xo/video/upload/v1794243301/ARIA_Sizzle_Reel_Website_1.mp4" type="video/mp4">
+          Your browser does not support HTML video.
+        </video>
+      </div>
+      <div class="performance-caption">Live performance · Cape Town</div>
+    </section>
+
+    <section class="section occasions" id="occasions">
+      <div class="section-label">The setting</div>
+      <h2>For events and places that deserve more than background music.</h2>
+
+      <div class="occasion-grid">
+        <div class="occasion-card occasion-one">
+          <div class="occasion-text">
+            <h3>Luxury Weddings</h3>
+            <p>From meaningful moments to joyful, high-energy celebrations — music your guests will feel and remember.</p>
+          </div>
+        </div>
+
+        <div class="occasion-card occasion-two">
+          <div class="occasion-text">
+            <h3>Corporate Events</h3>
+            <p>A distinctive live performance that elevates the occasion, engages guests and gives an event or message greater impact.</p>
+          </div>
+        </div>
+
+        <div class="occasion-card occasion-three">
+          <div class="occasion-text">
+            <h3>Immersive Destinations</h3>
+            <p>For luxury retreats, exceptional venues and experience designers creating moments of presence, connection and wonder.</p>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="occasion-card occasion-three">
-        <div class="occasion-text">
-          <h3>Extraordinary Places</h3>
-          <p>From beautiful landscapes to remarkable destinations.</p>
-        </div>
+    <section class="section about" id="about">
+      <div class="about-image"></div>
+      <div class="about-copy">
+        <div class="section-label">The artist</div>
+        <h2>Classical roots. An instinct for the unexpected.</h2>
+        <p>
+          ARIA is a South African violinist and DJ with a classical music education and a degree in music. Her work brings the expressive depth and discipline of classical training into an exploratory world of electronic sound, improvisation and live performance.
+        </p>
+        <p>
+          Drawn to the emotional power of music and its ability to connect people, she creates performances that move beyond traditional musical boundaries — balancing musical sensitivity with rhythm, energy and spontaneity.
+        </p>
+        <p>
+          Based in Cape Town, ARIA performs for luxury weddings, premium corporate events and immersive experiences across South Africa and internationally.
+        </p>
+        <div class="about-signature">ARIA</div>
       </div>
-    </div>
-  </section>
-
-  <section class="section about" id="about">
-    <div class="about-image"></div>
-    <div class="about-copy">
-      <div class="section-label">The artist</div>
-      <h2>Rooted in music. Inspired by possibility.</h2>
-      <p>
-        ARIA is a South African violinist and DJ whose musical journey brings together classical foundations, electronic music and a love of live performance.
-      </p>
-      <p>
-        With a background in classical violin and a passion for exploring sound, rhythm and improvisation, she creates performances that move beyond traditional musical boundaries.
-      </p>
-      <p>
-        Based in Cape Town, ARIA performs for weddings, events and unique destinations across South Africa and beyond.
-      </p>
-      <div class="about-signature">ARIA</div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <section class="contact" id="contact">
     <div class="section-label">Bookings & enquiries</div>
     <h2>Let's create something extraordinary.</h2>
     <p>
-      For weddings, events, collaborations and performance enquiries, get in touch.
+      For luxury weddings, corporate events, destination experiences and creative collaborations, get in touch.
     </p>
     <a href="mailto:bookings@ariaviolin.com" class="button button-gold">Enquire About a Booking</a>
     <a href="mailto:bookings@ariaviolin.com" class="contact-email">bookings@ariaviolin.com</a>
   </section>
 
   <footer>
-  <div class="footer-logo">ARIA</div>
-  <div>© <span id="year"></span> ARIA. All rights reserved.</div>
-
-  <div style="display: flex; justify-content: center; align-items: center; gap: 28px;">
-    <a href="https://www.instagram.com/aria_violinist/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-    <a href="https://thegigster.com/book/aria" target="_blank" rel="noopener noreferrer">Gigster ↗</a>
-  </div>
-
-  <div>Cape Town · South Africa</div>
-</footer>
+    <div class="footer-logo">ARIA</div>
+    <div>© <span id="year"></span> ARIA. All rights reserved.</div>
+    <div style="display: flex; justify-content: center; align-items: center; gap: 28px;">
+      <a href="https://www.instagram.com/aria_violinist/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+      <a href="https://thegigster.com/book/aria" target="_blank" rel="noopener noreferrer">Gigster ↗</a>
+    </div>
+    <div>Cape Town · South Africa</div>
+  </footer>
 
   <script>
     const menuToggle = document.getElementById('menuToggle');
@@ -791,6 +549,7 @@
       link.addEventListener('click', () => {
         navLinks.classList.remove('open');
         menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation');
         menuToggle.textContent = '☰';
       });
     });
